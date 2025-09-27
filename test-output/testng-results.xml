@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="2" total="6" passed="4" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-07-27T19:45:24 GMT-05:00" name="Suite" finished-at="2025-07-27T19:45:24 GMT-05:00" duration-ms="40">
+    <groups>
+      <group name="smoke">
+        <method signature="TestngPractise3.Scenario4(java.lang.String)[pri:0, instance:Test.TestngPractise3@65fb9ffc]" name="Scenario4" class="Test.TestngPractise3"/>
+        <method signature="TestngPractise3.Scenario6()[pri:0, instance:Test.TestngPractise3@65fb9ffc]" name="Scenario6" class="Test.TestngPractise3"/>
+        <method signature="TestngPractise3.Scenario5()[pri:0, instance:Test.TestngPractise3@65fb9ffc]" name="Scenario5" class="Test.TestngPractise3"/>
+        <method signature="Tesngpractise.Scenario1()[pri:0, instance:Test.Tesngpractise@76505305]" name="Scenario1" class="Test.Tesngpractise"/>
+      </group> <!-- smoke -->
+    </groups>
+    <test started-at="2025-07-27T19:45:24 GMT-05:00" name="Test" finished-at="2025-07-27T19:45:24 GMT-05:00" duration-ms="40">
+      <class name="Test.Tesngpractise">
+        <test-method is-config="true" signature="beforeStartingSuite()[pri:0, instance:Test.Tesngpractise@76505305]" started-at="2025-07-27T19:45:24 GMT-05:00" name="beforeStartingSuite" finished-at="2025-07-27T19:45:24 GMT-05:00" duration-ms="6" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeStartingSuite -->
+        <test-method signature="Scenario1()[pri:0, instance:Test.Tesngpractise@76505305]" started-at="2025-07-27T19:45:24 GMT-05:00" name="Scenario1" finished-at="2025-07-27T19:45:24 GMT-05:00" duration-ms="5" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Scenario1 -->
+      </class> <!-- Test.Tesngpractise -->
+      <class name="Test.TestngPractise3">
+        <test-method signature="Scenario4(java.lang.String)[pri:0, instance:Test.TestngPractise3@65fb9ffc]" started-at="2025-07-27T19:45:24 GMT-05:00" name="Scenario4" finished-at="2025-07-27T19:45:24 GMT-05:00" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[https://www.google.com]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Scenario4 -->
+        <test-method signature="Scenario6()[pri:0, instance:Test.TestngPractise3@65fb9ffc]" started-at="2025-07-27T19:45:24 GMT-05:00" name="Scenario6" finished-at="2025-07-27T19:45:24 GMT-05:00" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Scenario6 -->
+        <test-method signature="Scenario5()[pri:0, instance:Test.TestngPractise3@65fb9ffc]" started-at="2025-07-27T19:45:24 GMT-05:00" name="Scenario5" finished-at="2025-07-27T19:45:24 GMT-05:00" depends-on-methods="Test.TestngPractise3.Scenario6, Test.TestngPractise3.Scenario4" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Scenario5 -->
+      </class> <!-- Test.TestngPractise3 -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
